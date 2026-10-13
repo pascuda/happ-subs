@@ -1,1 +1,48 @@
 #announce: base64:0JXRgdC70Lgg0YfRgtC+LdGC0L4g0L3QtSDRgNCw0LHQvtGC0LDQtdGCLCDQv9C40YjQuCDQsiB0ZyBAb2VFbGlzZWV2INC40LvQuCB2ayBvZV9vZQ==
+
+routing
+{
+    "BlockIp": [
+    ],
+    "BlockSites": [
+    ],
+    "DirectIp": [
+                "127.0.0.0/8",
+                "178.208.85.179",
+                "111.88.152.135",
+                "185.11.247.164"
+            ],
+    "DirectSites": [
+        "gav.nov.ru"
+
+    ],
+    "DnsHosts": {
+        "cloudflare-dns.com": "1.1.1.1",
+        "dns.google": "8.8.8.8"
+    },
+    "DomainStrategy": "IPIfNonMatch",
+    "DomesticDNSDomain": "https://dns.google/dns-query",
+    "DomesticDNSIP": "8.8.8.8",
+    "DomesticDNSType": "DoH",
+    "FakeDNS": "false",
+    "Geoipurl": "https://github.com/1andrevich/Re-filter-lists/releases/latest/download/geoip.dat",
+    "Geositeurl": "https://github.com/1andrevich/Re-filter-lists/releases/latest/download/geosite.dat",
+    "GlobalProxy": "false",
+    "LastUpdated": 1780346223,
+    "Name": "re:filter",
+    "ProxyIp": [
+        "geoip:REFILTER"
+    ],
+        "ProxySites": [
+            "happ-proxy.com",
+            "whatismyip.com",
+            "ifconfig.me",
+            "chatgpt.com",
+            "domain:gemini.google.com",
+            "domain:generativelanguage.googleapis.com"
+        ],
+    "RemoteDNSDomain": "https://cloudflare-dns.com/dns-query",
+    "RemoteDNSIP": "1.1.1.1",
+    "RemoteDNSType": "DoH",
+    "RouteOrder": "direct-proxy-block"
+}
