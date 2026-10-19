@@ -39,7 +39,8 @@ routing
             "ifconfig.me",
             "chatgpt.com",
             "domain:gemini.google.com",
-            "domain:generativelanguage.googleapis.com"
+            "domain:generativelanguage.googleapis.com",
+            "miro.com"
         ],
     "RemoteDNSDomain": "https://cloudflare-dns.com/dns-query",
     "RemoteDNSIP": "1.1.1.1",
