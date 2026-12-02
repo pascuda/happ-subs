@@ -4,6 +4,8 @@
 #subscription-always-hwid-enable: 1
 #subscription-auto-update-enable: 1
 #socks-auth-mode: manual
+#socks-auth-user: oe
+#socks-auth-password: oeoe
 #http-auth-mode: manual
 #http-auth-user: oe
 #http-auth-password: oeoe
